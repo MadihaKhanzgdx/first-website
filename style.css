@@ -1,0 +1,559 @@
+*{
+    /* background-color: white; */
+    color: black;
+    padding: 0px;
+    margin: 0px;
+      box-sizing: border-box;
+}
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: linear-gradient(#e6f4ff, white);
+}
+/* header start */
+
+.header{
+    background-color: rgb(222, 218, 218);
+    /* position: fixed;
+    top: 0px;
+     */
+}
+li{
+    display: inline-block;
+    padding: 6px;
+}
+.first{
+    margin-left: 120px;
+
+}
+.second{
+    margin-left: 100px;
+}
+/* header  end*/
+/* footer start */
+.footer{
+      background-color: white;
+      font-family:open sans-serif light;
+      /* position: fixed;
+      top: 0px; */
+}
+.center{
+    margin-left: 300px;
+}
+/* footer end */
+/* nav(1) start */
+.nav{
+    background-image: url(hero_bts_2025__kjxalx8t7ia2_large.jpg);
+    background-size:auto 600px;  
+    background-position:center center;
+    height: 700px;
+
+}
+.container{
+    border: 1px solid rgb(21, 152, 223);
+    width: 200px;
+    /* padding: 20px; */
+    background-color: rgb(38, 169, 244);
+    border-radius: 30px;
+}
+.first{
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    margin-right: 200px;
+}
+/* nav(1) end    */
+/* nav(2) start    */
+ .hero {
+  text-align: center;
+  padding-top: 80px;
+  padding-bottom: 100px;
+  position: relative;
+}
+
+.content h1 {
+  font-size: 48px;
+  font-weight: 600;
+  color: #1d1d1f;
+}
+
+.content p {
+  font-size: 20px;
+  color: #6e6e73;
+  margin-top: 10px;
+  line-height: 1.6;
+}
+
+.buttons {
+  margin-top: 20px;
+}
+
+.btn {
+  background-color: #0071e3;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  margin: 0 10px;
+  border-radius: 20px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #005bb5;
+}
+
+.image-container {
+  margin-top: 50px;
+  height: 500px;
+  background-image: url('hero_macbook_air_avail__fpm99qgohx2e_large.jpg');
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: center;
+
+}
+/* nav(2) end    */
+/* nav(3)   start  */
+.replace {
+  text-align: center;
+  padding-top: 380px;
+  padding-bottom: 100px;
+  margin-top: 0px;
+
+}
+
+.text h1 {
+  font-size: 48px;
+  font-weight: 600;
+  color: #1d1d1f;
+}
+
+.text p {
+  font-size: 20px;
+  color: #6e6e73;
+  margin-top: 10px;
+  line-height: 1.6;
+}
+
+.button {
+  margin-top: 20px;
+}
+
+.btn-primary {
+  background-color: #0071e3;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  margin: 0 10px;
+  border-radius: 20px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: #005bb5;
+}
+
+.iphone-container {
+  margin-top: 50px;
+  height: 500px;
+  background-image: url('hero_iphone_family__fuz5j2v5xx6y_large.jpg');
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: center;
+}
+/* nav(3) end    */
+/* nav(4) start    */
+.murge{
+    background-image: url(promo_ipadpro_avail__s271j89g8kii_large.jpg);
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    width: 50%;
+      position: absolute;
+  top: 2730px;
+}
+.change {
+  text-align: center;
+  padding-top: 380px;
+  padding-bottom: 100px;
+  margin-left: 40px;
+position: relative;
+bottom:290px;
+
+}
+
+.value h1 {
+  font-size: 48px;
+  font-weight: 600;
+  color: #1d1d1f;
+}
+
+.value p {
+  font-size: 20px;
+  color: #6e6e73;
+  margin-top: 10px;
+  line-height: 1.6;
+}
+
+.new-button {
+  margin-top: 20px;
+}
+
+.btn-secondary {
+  background-color: #0071e3;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  margin: 0 10px;
+  border-radius: 20px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.btn-secondary:hover {
+  background-color: #005bb5;
+}
+/* nav(4) end    */
+/* nav(5) start    */
+.apple{
+    background-image: url(promo_chatgpt__ezitunjy33u6_large.jpg);
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    width: 50%;
+    position: relative;
+    left: 50%;
+     position: absolute;
+  top: 2730px;
+}
+.wow {
+  text-align: center;
+  padding-top: 380px;
+  padding-bottom: 100px;
+
+}
+
+.number h1 {
+  font-size: 48px;
+  font-weight: 600;
+  color:white;
+}
+
+.number p {
+  font-size: 20px;
+  color:white;
+  margin-top: 10px;
+  line-height: 1.6;
+}
+
+.unique-button {
+  margin-top: 20px;
+}
+
+.my-button {
+  background-color: #0071e3;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  margin: 0 10px;
+  border-radius: 20px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.my-button:hover {
+  background-color: #005bb5;
+}
+/* nav(5) end    */
+/* nav(6) start    */
+.airpods{
+    background-image: url(promo_airpods_pro_2_avail__vkitqi3okwie_large.jpg);
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    width: 50%;
+    position: absolute;
+  top: 3400px;
+}
+sup{
+    color: white;
+}
+.smile {
+  text-align: center;
+  padding-top: 380px;
+  padding-bottom: 60px;
+
+}
+
+.numerical h1 {
+  font-size: 48px;
+  font-weight: 600;
+  color:white;
+}
+
+.numerical p {
+  font-size: 20px;
+  color:white;
+  margin-top: 10px;
+  line-height: 1.6;
+}
+
+.my-btn-autline {
+  margin-top: 20px;
+}
+
+.btn-autline {
+  background-color: #0071e3;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  margin: 0 10px;
+  border-radius: 20px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.btn-autline:hover {
+  background-color: #005bb5;
+}
+/* nav(6) end    */
+/* nav(7) start    */
+.watch{
+    background-image: url(promo_apple_watch_series_10_avail_lte__c70y29goir42_large.jpg);
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    width: 50%;
+    position: relative;
+    left: 50%;
+     position: absolute;
+  top: 3400px;
+}
+.happy {
+  text-align: center;
+  padding-top: 380px;
+  padding-bottom: 100px;
+  margin-left: 40px;
+position: relative;
+bottom:290px;
+}
+
+.exercise h1 {
+  font-size: 48px;
+  font-weight: 600;
+  color:black;
+}
+
+
+.exercise p {
+  font-size: 20px;
+  color:black;
+  margin-top: 10px;
+  line-height: 1.6;
+}
+
+.my-button-autline {
+  margin-top: 20px;
+}
+
+.button-autline {
+  background-color: #0071e3;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  margin: 0 10px;
+  border-radius: 20px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.button-autline:hover {
+  background-color: #005bb5;
+}
+/* nav(7) end    */
+/* nav(8) start    */
+.mobile{
+    background-image: url(promo_iphone_tradein__bugw15ka691e_large.jpg);
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    width: 50%;
+      position: absolute;
+  top: 4070px;
+}
+sup{
+    color: rgb(0, 0, 0);
+}
+.trade {
+text-align: center;
+  padding-top: 380px;
+  padding-bottom: 100px;
+  margin-left: 40px;
+position: relative;
+bottom:290px;
+
+}
+
+.tradein h1 {
+  font-size: 48px;
+  font-weight: 600;
+  color:rgb(0, 0, 0);
+}
+
+.tradein p {
+  font-size: 20px;
+  color:rgb(0, 0, 0);
+  margin-top: 10px;
+  line-height: 1.6;
+}
+
+.button-inline{
+  margin-top: 20px;
+}
+
+.autline {
+  background-color: #0071e3;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  margin: 0 10px;
+  border-radius: 20px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.autline:hover {
+  background-color: #005bb5;
+}
+/* nav(8) end    */
+/* nav(9) start    */
+.card{
+    background-image: url(promo_apple_card__5cm7draujpey_large.jpg);
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    width: 50%;
+    position: relative;
+    left: 50%;
+        position: absolute;
+  top: 4070px;
+
+}
+.marisa {
+  text-align: center;
+  padding-top: 380px;
+  padding-bottom: 100px;
+  margin-left: 40px;
+position: relative;
+bottom:290px;
+}
+
+.tradeout h1 {
+  font-size: 48px;
+  font-weight: 600;
+  color:black;
+}
+
+
+.tradeout p {
+  font-size: 20px;
+  color:black;
+  margin-top: 10px;
+  line-height: 1.6;
+}
+
+.button-blockline {
+  margin-top: 20px;
+}
+
+.freshup {
+  background-color: #0071e3;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  margin: 0 10px;
+  border-radius: 20px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.freshup:hover {
+  background-color: #005bb5;
+}
+/* nav(9) end    */
+/* nav(10) start    */
+.play{
+    background-image: url(980x551\ \(4\).jpg);
+    background-size:100% 100%;  
+    background-position:center center;
+    background-repeat: no-repeat;
+    height: 700px;
+        position: absolute;
+  top: 4780px;
+  width: 100%;
+
+
+}
+/* nav(10) end    */
+/* nav(11) start    */
+.information{
+ width: 50%;
+ position: relative;
+ left: 30%;
+   position: absolute;
+  top: 5610px;
+}
+.block-level{
+  display: block;
+}
+.links{
+
+width: 50%;
+ position: relative;
+ left: 30%;
+ border-bottom: 1px solid black;
+  position: absolute;
+  top: 6400px;
+
+}
+ .Shop{
+    width: 130px;
+ }
+.account{
+  width: 150px;
+   position: absolute;
+   top: 0px;
+   left: 130px;
+}
+.apple-store{
+   width: 180px;
+   position: absolute;
+   top: 0px;
+   left: 290px;
+   
+}
+.bussines{
+   width: 220px;
+    position: absolute;
+   top: 0px;
+   left: 460px;
+   
+}
+.Apple-values{
+   width: 180px;
+    position: absolute;
+   top: 0px;
+   left: 680px;
+   
+}
+.no-block{
+  color: blue;
+}
